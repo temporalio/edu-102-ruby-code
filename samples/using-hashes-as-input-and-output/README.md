@@ -10,9 +10,8 @@ do so in a separate terminal.
 
 ### Start the Microservice
 
-1. Navigate to the `utilities` directory at the root level of the course
+1. Navigate to the `microservice` directory at the root level of the course
 2. Change directories into the `microservice` directory
-   1. `cd utilities/microservice`
 3. Run the microservice
    1. `bundle exec ruby microservice.rb`
 
