@@ -6,7 +6,7 @@ gem 'temporalio'
 
 gem 'sinatra', '~> 4.1'
 
-gem 'puma', '~> 6.6'
+gem 'puma', '~> 7.2'
 gem 'rackup', '~> 2.2'
 
 gem 'minitest', '~> 5.25'
